@@ -1,0 +1,25 @@
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/crash.log
+terraform/*.tfplan
+terraform/*.tfvars
+terraform/terraform.tfvars
+terraform/.terraform.lock.hcl
+
+# SSH private keys
+*.pem
+id_ed25519
+id_rsa
+CW-1
+
+# Credentials
+key.json
+authorized_key
+credentials.json
+
+# Ansible
+ansible/*.retry
+ansible/inventory/*.secret
+ansible/inventory/*vault*
