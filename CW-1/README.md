@@ -52,8 +52,11 @@ Cоздайте ВМ, разверните на ней Elasticsearch. Устан
 
 #### Сеть - Решение
 
-Создаем VPC и подсети инфраструктуры
+Создаем VPC и подсети 
 <img width="1348" height="434" alt="изображение" src="https://github.com/user-attachments/assets/62dac26c-ce1f-4887-bc58-3fdb9902ab15" />
+
+Добавляем Security Groups 
+<img width="1348" height="474" alt="изображение" src="https://github.com/user-attachments/assets/05663c98-bb69-4ee6-89b3-76330a503394" />
 
 
 ### Резервное копирование
