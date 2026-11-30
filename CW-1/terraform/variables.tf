@@ -8,3 +8,7 @@ variable "folder_id" {
   type        = string
 }
 
+variable "bastion_source_cidr" {
+  description = "My external IP for SSH access to Bastion"
+  type        = string
+}
