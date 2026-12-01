@@ -30,7 +30,13 @@
 
 Создайте Application load balancer для распределения трафика на веб-сервера, созданные ранее. Укажите HTTP router, созданный ранее, задайте listener тип auto, порт 80.
 
-Протестируйте сайт curl -v <публичный IP балансера>:80
+Протестируйте сайт ``` curl -v <публичный IP балансера>:80 ```
+
+#### Сайт - Решение
+
+[Создаем две идентичные виртуальные машины в разных зонах ru-central1-a и ru-central1-d](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/web_servers.tf)
+<img width="1442" height="358" alt="изображение" src="https://github.com/user-attachments/assets/296c670b-0e83-4c48-9838-23229f6fb4d0" />
+
 
 ### Мониторинг
 
