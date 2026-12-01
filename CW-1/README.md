@@ -64,6 +64,13 @@
 Создайте ВМ, разверните на ней Prometheus. На каждую ВМ из веб-серверов установите Node Exporter и Nginx Log Exporter. Настройте Prometheus на сбор метрик с этих exporter.
 
 Создайте ВМ, установите туда Grafana. Настройте её на взаимодействие с ранее развернутым Prometheus. Настройте дешборды с отображением метрик, минимальный набор — Utilization, Saturation, Errors для CPU, RAM, диски, сеть, http_response_count_total, http_response_size_bytes. Добавьте необходимые tresholds на соответствующие графики.
+
+#### Мониторинг - решение
+
+[Создаем Security Group для мониторинга](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/monitoring_security_groups.tf)
+<img width="1407" height="122" alt="изображение" src="https://github.com/user-attachments/assets/75193135-3dca-4e3a-83c1-0629e8d0634f" />
+
+
 ### Логи
 
 Cоздайте ВМ, разверните на ней Elasticsearch. Установите filebeat в ВМ к веб-серверам, настройте на отправку access.log, error.log nginx в Elasticsearch.
