@@ -55,6 +55,8 @@
 [Создаем HTTP Router](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/alb_http_router.tf)
 <img width="1407" height="317" alt="изображение" src="https://github.com/user-attachments/assets/d7754ec5-44ee-485e-9d20-1ddfa6f67192" />
 
+[Создаем Load Balancer](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/alb_load_balancer.tf)
+<img width="1407" height="441" alt="изображение" src="https://github.com/user-attachments/assets/c34e18c4-22d9-43e7-a97a-a2df216e5b40" />
 
 
 ### Мониторинг
