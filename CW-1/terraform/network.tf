@@ -27,7 +27,7 @@ resource "yandex_vpc_subnet" "private_a" {
 
 resource "yandex_vpc_subnet" "private_b" {
   name           = "private-b"
-  zone           = "ru-central1-b"
+  zone           = "ru-central1-d"
   network_id     = yandex_vpc_network.netology.id
   v4_cidr_blocks = ["10.10.21.0/24"]
 
