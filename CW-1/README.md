@@ -37,6 +37,10 @@
 [Создаем две идентичные виртуальные машины в разных зонах ru-central1-a и ru-central1-d](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/web_servers.tf)
 <img width="1442" height="358" alt="изображение" src="https://github.com/user-attachments/assets/296c670b-0e83-4c48-9838-23229f6fb4d0" />
 
+[Настраиваем бастион с публичным ip-адресом](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/bastion.tf)
+<img width="1442" height="400" alt="изображение" src="https://github.com/user-attachments/assets/8b102fd1-ece7-43c6-be5f-854d0162e06c" />
+
+
 
 ### Мониторинг
 
