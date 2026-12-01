@@ -1,4 +1,4 @@
-<img width="1384" height="186" alt="изображение" src="https://github.com/user-attachments/assets/1afc99c4-a351-4973-ab28-b1ddb88a60f5" /># Курсовая работа на профессии "DevOps-инженер с нуля"
+# Курсовая работа на профессии "DevOps-инженер с нуля"
 
 ## Задача
 
