@@ -46,6 +46,9 @@
 [Добавляем index.html файл с помощью ansible на обе машины](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/deploy_site.yml)
 <img width="1384" height="171" alt="изображение" src="https://github.com/user-attachments/assets/2f2cc6a0-1f45-4c2a-88ec-f6594d690068" />
 
+[Создаем Target Group для наших серверов](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/alb_target_group.tf)
+<img width="1419" height="498" alt="изображение" src="https://github.com/user-attachments/assets/35496430-4e69-4303-be96-545da71a3d52" />
+
 
 ### Мониторинг
 
