@@ -1,0 +1,13 @@
+---
+- name: Deploy static website
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Copy website index
+      copy:
+        src: ../site/index.html
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: '0644'

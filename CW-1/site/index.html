@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крестики-нолики</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            user-select: none;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(145deg, #2b323c 0%, #1d2229 100%);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .game-container {
+            background: #2f3a44;
+            border-radius: 48px;
+            padding: 32px 28px;
+            box-shadow: 0 24px 32px rgba(0, 0, 0, 0.5), inset 0 1px 4px rgba(255, 255, 255, 0.1);
+            border: 1px solid #4b5a67;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ecf0f3;
+            font-weight: 500;
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .board {
+            display: grid;
+            grid-template-columns: repeat(3, 100px);
+            grid-template-rows: repeat(3, 100px);
+            gap: 12px;
+            background: #1e262e;
+            padding: 12px;
+            border-radius: 32px;
+            box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.6);
+        }
+
+        .cell {
+            background: #3e4b56;
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            font-weight: 600;
+            color: #f0f4f9;
+            cursor: pointer;
+            box-shadow: 0 6px 0 #151c22, 0 8px 12px rgba(0, 0, 0, 0.4);
+            transition: all 0.08s ease;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        .cell:hover {
+            background: #4d5c69;
+            transform: scale(1.02);
+        }
+
+        .cell:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #151c22, 0 5px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        .cell.win {
+            background: #5f7a8c;
+            box-shadow: 0 0 16px #9bc7e0, 0 4px 0 #2f404b;
+            color: #e7f3ff;
+        }
+
+        .status {
+            margin-top: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: #d6e2ea;
+            background: #26323b;
+            padding: 12px 24px;
+            border-radius: 60px;
+            font-size: 1.4rem;
+            font-weight: 500;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.5);
+            border: 1px solid #3e4f5c;
+        }
+
+        .status span {
+            background: #1d262e;
+            padding: 6px 22px;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #b7d9f0;
+            letter-spacing: 1px;
+        }
+
+        .restart-btn {
+            background: #4d697e;
+            border: none;
+            color: #f0f7ff;
+            font-size: 1.3rem;
+            font-weight: 600;
+            padding: 12px 32px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 0 #1e2a33, 0 6px 12px rgba(0, 0, 0, 0.3);
+            transition: all 0.1s ease;
+            letter-spacing: 1px;
+            border: 1px solid #6f8b9e;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        .restart-btn:hover {
+            background: #5e7f96;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 0 #1e2a33, 0 8px 16px rgba(0, 0, 0, 0.4);
+        }
+
+        .restart-btn:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #1e2a33, 0 5px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        .winner-x .cell.win {
+            color: #b7e4ff;
+            background: #4c6b80;
+        }
+
+        .winner-o .cell.win {
+            color: #ffd9b0;
+            background: #6e5a48;
+        }
+
+        .cell[data-value="X"] {
+            color: #b0e0ff;
+        }
+
+        .cell[data-value="O"] {
+            color: #ffcf9a;
+        }
+
+        /* просто для адаптивности на телефонах */
+        @media (max-width: 480px) {
+            .board {
+                grid-template-columns: repeat(3, 80px);
+                grid-template-rows: repeat(3, 80px);
+                gap: 8px;
+                padding: 8px;
+            }
+
+            .cell {
+                font-size: 4rem;
+                border-radius: 18px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .status {
+                font-size: 1.1rem;
+                padding: 10px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="game-container">
+        <h1>КРЕСТИКИ-НОЛИКИ</h1>
+        <div class="board" id="board">
+            <!-- 3x3 клетки создаются из JS -->
+        </div>
+        <div class="status">
+            Ход: <span id="playerDisplay">X</span>
+        </div>
+        <button class="restart-btn" id="restartBtn">🔄 Новая игра</button>
+    </div>
+    <script>
+        (function () {
+            // Игровое состояние
+            let board = ['', '', '', '', '', '', '', '', '']; // пустые строки
+            let currentPlayer = 'X';
+            let gameActive = true;
+            let winner = null; // null, 'X', 'O' или 'draw'
+
+            // DOM элементы
+            const boardEl = document.getElementById('board');
+            const playerDisplay = document.getElementById('playerDisplay');
+            const restartBtn = document.getElementById('restartBtn');
+
+            // Константы линий для победы
+            const winLines = [
+                [0, 1, 2], [3, 4, 5], [6, 7, 8], // строки
+                [0, 3, 6], [1, 4, 7], [2, 5, 8], // столбцы
+                [0, 4, 8], [2, 4, 6]             // диагонали
+            ];
+
+            // Создать игровое поле
+            function createBoard() {
+                boardEl.innerHTML = '';
+                for (let i = 0; i < 9; i++) {
+                    const cell = document.createElement('div');
+                    cell.classList.add('cell');
+                    cell.dataset.index = i;
+                    cell.dataset.value = '';
+                    cell.textContent = '';
+                    cell.addEventListener('click', () => handleCellClick(i));
+                    boardEl.appendChild(cell);
+                }
+            }
+
+            // Обновить отображение клеток
+            function updateBoardDisplay() {
+                const cells = boardEl.children;
+                for (let i = 0; i < 9; i++) {
+                    const cell = cells[i];
+                    const value = board[i];
+                    cell.textContent = value;
+                    cell.dataset.value = value || '';
+                    // Убираем класс win со всех
+                    cell.classList.remove('win');
+                }
+
+                // Если есть победитель — подсветить выигрышные клетки
+                if (winner && winner !== 'draw') {
+                    const winCombo = getWinningCombo();
+                    if (winCombo) {
+                        winCombo.forEach(index => {
+                            boardEl.children[index].classList.add('win');
+                        });
+                    }
+                }
+
+                // Обновить статус
+                if (winner === 'X' || winner === 'O') {
+                    playerDisplay.textContent = `Победил ${winner}!`;
+                } else if (winner === 'draw') {
+                    playerDisplay.textContent = `Ничья!`;
+                } else {
+                    playerDisplay.textContent = currentPlayer;
+                }
+            }
+
+            // Получить выигрышную комбинацию (если есть)
+            function getWinningCombo() {
+                for (const line of winLines) {
+                    const [a, b, c] = line;
+                    if (board[a] && board[a] === board[b] && board[a] === board[c]) {
+                        return line;
+                    }
+                }
+                return null;
+            }
+
+            // Проверка на победу или ничью, обновление состояния
+            function checkGameState() {
+                const winCombo = getWinningCombo();
+                if (winCombo) {
+                    // Есть победитель
+                    winner = board[winCombo[0]];
+                    gameActive = false;
+                    return;
+                }
+
+                // Проверка на ничью (все клетки заполнены, победителя нет)
+                if (board.every(cell => cell !== '')) {
+                    winner = 'draw';
+                    gameActive = false;
+                    return;
+                }
+
+                // Игра продолжается
+                winner = null;
+                gameActive = true;
+            }
+
+            // Обработчик клика по клетке
+            function handleCellClick(index) {
+                // Если игра неактивна, клетка уже занята или есть победитель — игнорируем
+                if (!gameActive || board[index] !== '') return;
+
+                // Ставим символ текущего игрока
+                board[index] = currentPlayer;
+                updateBoardDisplay();
+
+                // Проверяем состояние игры
+                checkGameState();
+
+                if (gameActive) {
+                    // Меняем игрока
+                    currentPlayer = currentPlayer === 'X' ? 'O' : 'X';
+                }
+
+                updateBoardDisplay(); // обновить статус и подсветку
+            }
+
+            // Сброс игры
+            function restartGame() {
+                // Сброс состояния
+                board = ['', '', '', '', '', '', '', '', ''];
+                currentPlayer = 'X';
+                gameActive = true;
+                winner = null;
+
+                // Очищаем поле и перерисовываем
+                const cells = boardEl.children;
+                for (let i = 0; i < 9; i++) {
+                    const cell = cells[i];
+                    cell.textContent = '';
+                    cell.dataset.value = '';
+                    cell.classList.remove('win');
+                }
+
+                // Обновляем статус
+                playerDisplay.textContent = currentPlayer;
+                // На всякий случай пересоздаём доску (для сброса обработчиков не нужно, но обновим данные)
+                // но обработчики уже привязаны к индексам, так что достаточно очистить.
+            }
+
+            // Инициализация
+            function init() {
+                createBoard();
+                restartGame(); // сброс и установка начального статуса
+                restartBtn.addEventListener('click', restartGame);
+            }
+
+            // Запуск после загрузки
+            init();
+        })();
+    </script>
+</body>
+
+</html>
