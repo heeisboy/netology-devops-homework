@@ -52,6 +52,10 @@
 [Создаем Backend Group](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/alb_backend_group.tf) 
 <img width="1407" height="317" alt="изображение" src="https://github.com/user-attachments/assets/c3201758-bb88-4ae6-b5bc-cd51d045ad0b" />
 
+[Создаем HTTP Router](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/alb_http_router.tf)
+<img width="1407" height="317" alt="изображение" src="https://github.com/user-attachments/assets/d7754ec5-44ee-485e-9d20-1ddfa6f67192" />
+
+
 
 ### Мониторинг
 
