@@ -1,4 +1,4 @@
-# Курсовая работа на профессии "DevOps-инженер с нуля"
+<img width="1384" height="186" alt="изображение" src="https://github.com/user-attachments/assets/1afc99c4-a351-4973-ab28-b1ddb88a60f5" /># Курсовая работа на профессии "DevOps-инженер с нуля"
 
 ## Задача
 
@@ -39,6 +39,9 @@
 
 [Настраиваем бастион с публичным ip-адресом](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/bastion.tf)
 <img width="1442" height="400" alt="изображение" src="https://github.com/user-attachments/assets/8b102fd1-ece7-43c6-be5f-854d0162e06c" />
+
+[С помощью ansible устанавливаем nginx на машины web-1 и web-2](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/install_nginx.yml)
+<img width="1384" height="186" alt="изображение" src="https://github.com/user-attachments/assets/1230af85-e02b-4a55-ba96-644e8a8a80ba" />
 
 
 
