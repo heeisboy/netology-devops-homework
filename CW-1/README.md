@@ -58,6 +58,10 @@ Cоздайте ВМ, разверните на ней Elasticsearch. Устан
 Добавляем Security Groups 
 <img width="1348" height="474" alt="изображение" src="https://github.com/user-attachments/assets/05663c98-bb69-4ee6-89b3-76330a503394" />
 
+Настраиваем NAT и private routing
+<img width="1116" height="299" alt="изображение" src="https://github.com/user-attachments/assets/dde60dcb-30b9-4b5f-9bbb-ba77d7d4f35c" />
+
+
 
 ### Резервное копирование
 
