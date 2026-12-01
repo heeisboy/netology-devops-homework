@@ -43,6 +43,8 @@
 [С помощью ansible устанавливаем nginx на машины web-1 и web-2](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/install_nginx.yml)
 <img width="1384" height="186" alt="изображение" src="https://github.com/user-attachments/assets/1230af85-e02b-4a55-ba96-644e8a8a80ba" />
 
+[Добавляем index.html файл с помощью ansible на обе машины](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/deploy_site.yml)
+<img width="1384" height="171" alt="изображение" src="https://github.com/user-attachments/assets/2f2cc6a0-1f45-4c2a-88ec-f6594d690068" />
 
 
 ### Мониторинг
