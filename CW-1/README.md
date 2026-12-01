@@ -49,6 +49,9 @@
 [Создаем Target Group для наших серверов](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/alb_target_group.tf)
 <img width="1419" height="498" alt="изображение" src="https://github.com/user-attachments/assets/35496430-4e69-4303-be96-545da71a3d52" />
 
+[Создаем Backend Group](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/alb_backend_group.tf) 
+<img width="1407" height="317" alt="изображение" src="https://github.com/user-attachments/assets/c3201758-bb88-4ae6-b5bc-cd51d045ad0b" />
+
 
 ### Мониторинг
 
