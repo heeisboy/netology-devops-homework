@@ -73,6 +73,8 @@
 [Разворачиваем две виртуальные машины для prometheus и grafana](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/monitoring_vms.tf)
 <img width="1426" height="159" alt="изображение" src="https://github.com/user-attachments/assets/a55a14d7-6001-47ab-8ade-597eb81f98b4" />
 
+[Устанавливаем prometheus с помощью ansible](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/install_prometheus.yml)
+<img width="1351" height="126" alt="изображение" src="https://github.com/user-attachments/assets/c15e1f0d-97f8-44be-88cd-db83124d01a4" />
 
 
 ### Логи
