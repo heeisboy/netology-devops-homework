@@ -80,6 +80,8 @@
 
 -[Создаем плейбук для применения конфигурации](github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/configure_prometheus.yml)
 
+[Скачиваем и устанавливаем Grafana с помощью ansible](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/install_grafana.yml)
+<img width="1351" height="126" alt="изображение" src="https://github.com/user-attachments/assets/fe5d01e7-9e8e-4518-a803-cbc76884d43e" />
 
 
 ### Логи
