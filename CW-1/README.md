@@ -83,6 +83,9 @@
 [Скачиваем и устанавливаем Grafana с помощью ansible](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/install_grafana.yml)
 <img width="1351" height="126" alt="изображение" src="https://github.com/user-attachments/assets/fe5d01e7-9e8e-4518-a803-cbc76884d43e" />
 
+Grafana успешно поднята
+<img width="1908" height="363" alt="изображение" src="https://github.com/user-attachments/assets/c16d95a9-4b68-4370-8939-a8de6b4a8f7d" />
+
 
 ### Логи
 
