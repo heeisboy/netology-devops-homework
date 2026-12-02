@@ -70,6 +70,9 @@
 [Создаем Security Group для мониторинга](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/monitoring_security_groups.tf)
 <img width="1407" height="122" alt="изображение" src="https://github.com/user-attachments/assets/75193135-3dca-4e3a-83c1-0629e8d0634f" />
 
+[Разворачиваем две виртуальные машины для prometheus и grafana](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/monitoring_vms.tf)
+<img width="1426" height="119" alt="изображение" src="https://github.com/user-attachments/assets/7d95c26d-d715-4d94-b5b2-60508c527354" />
+
 
 ### Логи
 
