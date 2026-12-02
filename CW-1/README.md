@@ -76,6 +76,11 @@
 [Устанавливаем prometheus с помощью ansible](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/install_prometheus.yml)
 <img width="1351" height="126" alt="изображение" src="https://github.com/user-attachments/assets/c15e1f0d-97f8-44be-88cd-db83124d01a4" />
 
+-[Создаем конфигурацию Prometheus](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/prometheus.yml)
+
+-[Создаем плейбук для применения конфигурации](github.com/heeisboy/netology-devops-homework/blob/main/CW-1/ansible/configure_prometheus.yml)
+
+
 
 ### Логи
 
