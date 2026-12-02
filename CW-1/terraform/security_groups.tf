@@ -76,6 +76,12 @@ resource "yandex_vpc_security_group" "web" {
     predefined_target = "loadbalancer_healthchecks"
   }
 
+  ingress {
+    protocol          = "TCP"
+    port              = 9100
+    security_group_id = yandex_vpc_security_group.prometheus.id
+  }
+
   egress {
     description    = "Allow all outgoing traffic"
     protocol       = "ANY"
