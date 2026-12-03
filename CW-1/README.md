@@ -86,6 +86,11 @@
 Grafana успешно поднята
 <img width="1908" height="363" alt="изображение" src="https://github.com/user-attachments/assets/c16d95a9-4b68-4370-8939-a8de6b4a8f7d" />
 
+Создаем графики в Grafana
+<img width="1601" height="772" alt="изображение" src="https://github.com/user-attachments/assets/99aff06d-396f-4e26-84d3-800cf0621086" />
+<img width="1601" height="349" alt="изображение" src="https://github.com/user-attachments/assets/c272e464-bb64-410f-9bab-f2e003040fb6" />
+
+
 
 ### Логи
 
