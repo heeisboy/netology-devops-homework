@@ -1,4 +1,4 @@
-# Курсовая работа на профессии "DevOps-инженер с нуля"
+<img width="1372" height="146" alt="image" src="https://github.com/user-attachments/assets/4c2cee59-2873-4ba6-b559-fd3d511e08b1" /># Курсовая работа на профессии "DevOps-инженер с нуля"
 
 ## Задача
 
@@ -97,6 +97,13 @@ Grafana успешно поднята
 Cоздайте ВМ, разверните на ней Elasticsearch. Установите filebeat в ВМ к веб-серверам, настройте на отправку access.log, error.log nginx в Elasticsearch.
 
 Создайте ВМ, разверните на ней Kibana, сконфигурируйте соединение с Elasticsearch.
+
+#### Логи - решение
+
+[Создаем Security Group для elasticsearch и kibana]()
+<img width="1372" height="146" alt="image" src="https://github.com/user-attachments/assets/5a2b5965-c505-46e4-beb3-84c84cacb7c6" />
+
+
 ### Сеть
 
 Разверните один VPC. Сервера web, Prometheus, Elasticsearch поместите в приватные подсети. Сервера Grafana, Kibana, application load balancer определите в публичную подсеть.
