@@ -1,0 +1,30 @@
+---
+- name: Fix Nginx Log Exporter permissions
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Create systemd override directory
+      file:
+        path: /etc/systemd/system/prometheus-nginxlog-exporter.service.d
+        state: directory
+        owner: root
+        group: root
+        mode: '0755'
+
+    - name: Copy systemd override
+      copy:
+        src: nginxlog-exporter-override.conf
+        dest: /etc/systemd/system/prometheus-nginxlog-exporter.service.d/override.conf
+        owner: root
+        group: root
+        mode: '0644'
+
+    - name: Reload systemd
+      systemd:
+        daemon_reload: true
+
+    - name: Restart Nginx Log Exporter
+      service:
+        name: prometheus-nginxlog-exporter
+        state: restarted

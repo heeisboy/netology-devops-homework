@@ -12,3 +12,9 @@ scrape_configs:
       - targets:
           - "10.10.20.21:9100"
           - "10.10.21.28:9100"
+
+  - job_name: "nginx_log_exporter"
+    static_configs:
+      - targets:
+          - "10.10.20.21:4040"
+          - "10.10.21.28:4040"

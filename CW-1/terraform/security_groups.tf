@@ -82,6 +82,12 @@ resource "yandex_vpc_security_group" "web" {
     security_group_id = yandex_vpc_security_group.prometheus.id
   }
 
+  ingress {
+    protocol          = "TCP"
+    port              = 4040
+    security_group_id = yandex_vpc_security_group.prometheus.id
+  }
+
   egress {
     description    = "Allow all outgoing traffic"
     protocol       = "ANY"

@@ -1,0 +1,23 @@
+---
+- name: Install Nginx Log Exporter
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Download Nginx Log Exporter package
+      get_url:
+        url: "https://github.com/martin-helmich/prometheus-nginxlog-exporter/releases/download/v1.9.2/prometheus-nginxlog-exporter_1.9.2_linux_amd64.deb"
+        dest: /tmp/prometheus-nginxlog-exporter.deb
+        mode: '0644'
+        timeout: 300
+
+    - name: Install Nginx Log Exporter
+      apt:
+        deb: /tmp/prometheus-nginxlog-exporter.deb
+        state: present
+
+    - name: Enable and start Nginx Log Exporter
+      service:
+        name: prometheus-nginxlog-exporter
+        state: started
+        enabled: true

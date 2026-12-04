@@ -1,0 +1,20 @@
+---
+- name: Configure Nginx Log Exporter
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Copy Nginx Log Exporter configuration
+      copy:
+        src: nginxlog-exporter.hcl
+        dest: /etc/prometheus-nginxlog-exporter.hcl
+        owner: root
+        group: root
+        mode: '0644'
+      notify: Restart Nginx Log Exporter
+
+  handlers:
+    - name: Restart Nginx Log Exporter
+      service:
+        name: prometheus-nginxlog-exporter
+        state: restarted
