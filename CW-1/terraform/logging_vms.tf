@@ -60,3 +60,4 @@ resource "yandex_compute_instance" "kibana" {
     ssh-keys = "ubuntu:${file(pathexpand("/home/rmn/.ssh/id_ed25519.pub"))}"
   }
 }
+
