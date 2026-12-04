@@ -1,4 +1,4 @@
-<img width="1372" height="146" alt="image" src="https://github.com/user-attachments/assets/4c2cee59-2873-4ba6-b559-fd3d511e08b1" /># Курсовая работа на профессии "DevOps-инженер с нуля"
+# Курсовая работа на профессии "DevOps-инженер с нуля"
 
 ## Задача
 
@@ -100,8 +100,12 @@ Cоздайте ВМ, разверните на ней Elasticsearch. Устан
 
 #### Логи - решение
 
-[Создаем Security Group для elasticsearch и kibana]()
+[Создаем Security Group для elasticsearch и kibana](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/logging_security_groups.tf)
 <img width="1372" height="146" alt="image" src="https://github.com/user-attachments/assets/5a2b5965-c505-46e4-beb3-84c84cacb7c6" />
+
+[Создаем 2 ВМ под elasticsearch и kibana](https://github.com/heeisboy/netology-devops-homework/blob/main/CW-1/terraform/logging_vms.tf)
+<img width="1372" height="217" alt="image" src="https://github.com/user-attachments/assets/befa5ab2-290d-494d-ac2d-0fe9ca6412d3" />
+
 
 
 ### Сеть
