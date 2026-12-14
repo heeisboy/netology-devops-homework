@@ -22,7 +22,10 @@
 ### Создание репозитория и первого коммита - Решение
 
 Создаем аккаунт на github, проходим авторизацию, регистрируем токены, создаем новый репозиторий, делаем первый коммит по заданию
+<img width="960" height="145" alt="image" src="https://github.com/user-attachments/assets/d4d6aea6-beb2-458a-ac86-513696642417" />
+<img width="960" height="75" alt="image" src="https://github.com/user-attachments/assets/a81b9a35-c0d7-43e0-8437-e32b7b921adf" />
 
+---
 
 ### Создание файлов .gitignore и второго коммита
 
@@ -37,6 +40,27 @@
 Создаем файл .gitignore и добавляем в следующий коммит
 
 Создаем файл terraform/.gitignore. В нем указано, что файлы логов, состояний, конфигураций, а также файлы, которые содержат пароли, приватные ключи и другие секретные данные, будут проигнорированны в будущем.
+<img width="960" height="231" alt="image" src="https://github.com/user-attachments/assets/3998f821-4095-4ac8-9d60-7bf9c4f9970e" />
 
 Делаем коммит с новыми и измененными файлами с комментарием "Added gitignore"
 
+---
+
+### Эксперимент с удалением и перемещением файлов (третий и четвёртый коммит) 
+
+1. Создайте файлы will_be_deleted.txt (с текстом will_be_deleted) и will_be_moved.txt (с текстом will_be_moved) и закоммите их с комментарием Prepare to delete and move.
+2. В случае необходимости обратитесь к официальной документации — здесь подробно описано, как выполнить следующие шаги.
+3. Удалите файл will_be_deleted.txt с диска и из репозитория.
+4. Переименуйте (переместите) файл will_be_moved.txt на диске и в репозитории, чтобы он стал называться has_been_moved.txt.
+5. Закоммитьте результат работы с комментарием Moved and deleted.
+
+### Эксперимент с удалением и перемещением файлов (третий и четвёртый коммит) - Решение
+
+Создаем файлы и коммитим их
+<img width="920" height="238" alt="image" src="https://github.com/user-attachments/assets/da8bc75b-bfd7-4f16-96c1-13dcc6b7605f" />
+
+Удаляем и перименовываем файлы
+<img width="920" height="168" alt="image" src="https://github.com/user-attachments/assets/0fa813fb-2af6-48ee-a05c-847797d1a37b" />
+<img width="920" height="99" alt="image" src="https://github.com/user-attachments/assets/f647af9f-cb8e-4e22-9cfa-72c4ed21bdbe" />
+
+<img width="923" height="569" alt="image" src="https://github.com/user-attachments/assets/383ce936-970d-4781-aa4a-72318cef87b8" />
