@@ -64,3 +64,5 @@
 <img width="920" height="99" alt="image" src="https://github.com/user-attachments/assets/f647af9f-cb8e-4e22-9cfa-72c4ed21bdbe" />
 
 <img width="923" height="569" alt="image" src="https://github.com/user-attachments/assets/383ce936-970d-4781-aa4a-72318cef87b8" />
+<img width="983" height="138" alt="изображение" src="https://github.com/user-attachments/assets/8db790d4-d556-4087-9cba-eb70d45a9505" />
+
